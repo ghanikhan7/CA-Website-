@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF7F2;
+  --color-ivory-warm: #F3EDE2;
+  --color-navy: #0C1E33;
+  --color-navy-mid: #142D4C;
+  --color-gold: #B89047;
+  --color-gold-light: #D4B475;
+  --color-gold-dark: #946F2D;
+  --color-ink: #1C2430;
+  --color-muted: #5A6370;
+  --color-rule: #E6DFD3;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF7F2;
+    color: #1C2430;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: #FAF7F2;
+    color: #1C2430;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    color: #0C1E33;
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: #0C1E33;
+    color: #FAF7F2;
+  }
+
+  :focus-visible {
+    outline: 2px solid #B89047;
+    outline-offset: 2px;
+  }
+}
+
+/* Realistic subtle 3D depth & layered elevation shadows */
+.depth-bar {
+  box-shadow:
+    0 20px 45px -16px rgba(12, 30, 51, 0.14),
+    0 4px 14px -4px rgba(12, 30, 51, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.depth-card {
+  box-shadow:
+    0 10px 28px -14px rgba(12, 30, 51, 0.11),
+    0 2px 8px -2px rgba(12, 30, 51, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.depth-card-hover {
+  box-shadow:
+    0 22px 42px -16px rgba(12, 30, 51, 0.2),
+    0 8px 18px -6px rgba(12, 30, 51, 0.09);
+}
+
+.gold-btn-shadow {
+  box-shadow:
+    0 10px 22px -10px rgba(148, 111, 45, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+}
+
+.navy-panel-shadow {
+  box-shadow:
+    0 24px 48px -18px rgba(12, 30, 51, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.09);
+}
